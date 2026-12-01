@@ -1,8 +1,8 @@
 body {
-  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-  background-image: url(images/bkg_flowers.png);
-  background-color: rgb(68, 5, 89);
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  background-image: url(images/BG.jpg);
   padding: 1rem;
+  max-width: 4000px;
 }
 
 .wrapper {
@@ -26,8 +26,8 @@ header h1 {
 }
 
 nav {
-  background-color: rgb(61, 6, 64);
-  border: 2px solid rgb(61, 6, 64);
+  background-color: rgb(71, 20, 82);
+  border: 2px solid rgb(71, 20, 82);
   text-transform: uppercase;
 }
 
@@ -36,6 +36,8 @@ nav ul {
   justify-content: space-around;
   align-items: center;
   flex-wrap: wrap;
+  flex-direction: column;
+  align-items: center;
 }
 
 nav li {
@@ -58,6 +60,10 @@ nav a:hover {
   font-size: 135%;
   line-height: 1.4;
   padding: 1rem 2rem;
+}
+
+.text{
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
 .pic-right{
