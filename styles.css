@@ -1,32 +1,32 @@
+/* index.html */
 body {
-  font-family: Georgia, 'Times New Roman', Times, serif;
-  background-image: url(images/BG.jpg);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: rgb(252, 249, 255);
+  padding: 1rem;
+  background-image: url(images/Background1.jpg);
 }
 
 .wrapper {
-  background-color: white;
+  background-color: rgb(176, 152, 241);
   max-width: 64rem;
   margin: 0 auto;
-  border: 1px solid black;
-  box-shadow: 2px 2px 20px black;
+  border: rgb(43, 7, 77);
 }
 
 header {
-  background-image: url(images/bgfinal.jpeg);
   padding: 0.75rem 1rem;
-  text-align: center;
-  
+  text-align: center; 
 }
 
 header h1 {
-  font-size: 300%;
-  color: white;
-  text-shadow: black 2px 2px 10px;
+  font-size: 325%;
+  color:  rgb(43, 7, 77);
 }
 
 nav {
-  background-color: rgb(71, 20, 82);
-  border: 2px solid rgb(71, 20, 82);
+  background-image: url(images/Background1.jpg);
+  /* background-color: white; */
+  border: 2px rgb(43, 7, 77);
   text-transform: uppercase;
 }
 
@@ -35,8 +35,6 @@ nav ul {
   justify-content: space-around;
   align-items: center;
   flex-wrap: wrap;
-  flex-direction: column;
-  align-items: center;
 }
 
 nav li {
@@ -45,20 +43,36 @@ nav li {
 }
 
 nav a{
-  color: white;
+  color: rgb(43, 7, 77);
   text-decoration: none;
   padding: 1rem 2rem;
 }
 
 nav a:hover {
-  background-color: black;
+  background-color:  rgb(43, 7, 77);
   border-radius: 1rem;
+  color: white
+}
+
+.main {
+  display: grid;
+  gap: 1rem;
+  padding: 0.5rem;
 }
 
 .left-column{
   font-size: 135%;
-  line-height: 1.4;
+  line-height: 1.5;
   padding: 1rem 2rem;
+  color: rgb(43, 7, 77);
+  min-width: 0;
+  display: table;
+}
+
+.left-column h2{
+  font-size: 150%;
+  color:rgb(43, 7, 77);
+  border-bottom: 1px solid rgb(43, 7, 77);
 }
 
 .text{
@@ -68,19 +82,16 @@ nav a:hover {
 .pic-right{
   float: right;
   border: 5px solid white;
-  box-shadow:2px 2px 7px black;
-  margin: 0 0 1rem 2rem;
-}
-
-.left-column h2{
-  font-size: 150%;
-  color:#5c2d6f;
-  border-bottom: 1px solid #5c2d6f;
+  box-shadow: 2px 2px 7px black;
+  margin: 0 0 1.5rem 2rem;
+  width: 250px;
+  max-width: 100%;
+  height: auto; 
 }
 
 footer {
   text-align: center;
-  background-color: #5c2d6f;
+  background-color: rgb(43, 7, 77);
   color: white;
   padding: 1rem;
   font-style: 80%;
@@ -90,3 +101,37 @@ img{
   max-width: 100%;
   height: auto;
 }
+
+/* jewelry.html */
+
+.jewelry-photos {
+  display: flex;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+  float: right;
+  background-color: rgb(215, 209, 246);
+  padding: 1rem;
+  margin-left: 1rem;
+  margin-bottom: 1rem;
+}
+
+.jewelry-photos img{
+  width: 30%;
+  min-width: 0;
+  flex: 1 1 0;
+  height: auto;
+  border: 5px solid white;
+  box-shadow: 2px 2px 7px black;
+}
+
+/* about.html */
+
+.about-me {
+   float: left;
+   background-color: white;
+   padding: 1rem;
+   margin-right: 1rem;
+   margin-bottom: 1rem;
+}
+
